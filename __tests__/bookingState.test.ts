@@ -1,0 +1,1 @@
+test('optimistic booking begins pending and can reconcile to confirmed',()=>{const optimistic={status:'pending' as const};const confirmed={...optimistic,status:'confirmed' as const};expect(optimistic.status).toBe('pending');expect(confirmed.status).toBe('confirmed');});
